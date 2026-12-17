@@ -1,5 +1,19 @@
 # MetroidZeroMissionRecomp
 
+<p align="center"><img src="docs/media/banner.svg" alt="Metroid Zero Mission Recomp" width="100%"></p>
+
+<p align="center">
+  <img alt="original: GBA" src="https://img.shields.io/badge/original-GBA-6552a5?style=flat-square">
+  <img alt="target: Windows x64" src="https://img.shields.io/badge/target-Windows%20x64-0078D4?style=flat-square">
+  <a href="https://github.com/mstan/gbarecomp"><img alt="framework: GBARecomp" src="https://img.shields.io/badge/framework-GBARecomp-526d85?style=flat-square"></a>
+  <a href="LICENSE"><img alt="integration license: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/integration%20license-PolyForm%20Noncommercial%201.0.0-506779?style=flat-square"></a>
+  <img alt="status: Experimental preview" src="https://img.shields.io/badge/status-Experimental%20preview-b38a42?style=flat-square">
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/MetroidZeroMissionRecomp/releases">发行记录</a> · <a href="https://github.com/Zaxaerith/MetroidZeroMissionRecomp/issues">反馈问题</a> · <a href="LICENSE">许可证</a></p>
+<p align="center">非官方项目 · 自备合法获取的 ROM 和 BIOS · 实际验证范围见下文</p>
+
+---
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 基于 [GBARecomp](https://github.com/mstan/gbarecomp) 与 [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui)（原 `mstan/recomp-ui`）构建的 **《银河战士：零点任务》（Metroid: Zero Mission，美版，编号：BMXE，Revision 0）** 原生 Windows x64 静态重编译集成项目。
